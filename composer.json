@@ -8,14 +8,20 @@
             "email": "info@microweber.com"
         }
     ],
-    "keywords": ["website", "cms", "template", "school & universities", "consulting & coaching" ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "school and universities",
+        "consulting and coaching"
+    ],
     "extra": {
         "laravel": {
             "providers": [],
-            "aliases": {
-
-            }
-        }
+            "aliases": {}
+        },
+        "preview_url": "https://templates.microweber.com/school/public",
+        "target-dir": "School"
     },
     "autoload": {
         "psr-4": {
@@ -29,8 +35,5 @@
             "Templates\\School\\Tests\\": "tests/"
         }
     },
-    "extra": {
-        "preview_url": "https://templates.microweber.com/school/public"
-    },
-    "target-dir": "School"
+    "license": "MIT"
 }
