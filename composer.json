@@ -1,0 +1,36 @@
+{
+    "name": "microweber-templates/school",
+    "description": "",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": ["website", "cms", "template", "school & universities", "consulting & coaching" ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Templates\\School\\": "",
+            "Templates\\School\\Database\\Factories\\": "database/factories/",
+            "Templates\\School\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Templates\\School\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "preview_url": "https://templates.microweber.com/school/public"
+    },
+    "target-dir": "School"
+}

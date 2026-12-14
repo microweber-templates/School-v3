@@ -1,0 +1,11 @@
+{
+    "name": "School",
+    "alias": "school",
+    "description": "",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\School\\Providers\\SchoolServiceProvider"
+    ],
+    "files": []
+}
