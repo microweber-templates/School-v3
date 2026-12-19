@@ -20,7 +20,7 @@
             "providers": [],
             "aliases": {}
         },
-        "preview_url": "https://templates.microweber.com/school/public",
+        "preview_url": "https://school.sites.microweber.page",
         "target-dir": "School"
     },
     "autoload": {
