@@ -52,11 +52,11 @@
 
     <footer class="school-foot">
         <nav aria-label="Footer">
-            <a href="#about">ABOUT</a>
-            <a href="#features">FEATURES</a>
-            <a href="#directions">DIRECTIONS</a>
-            <a href="#teachers">TEACHERS</a>
-            <a href="#faq">FAQ</a>
+            <a href="{{ site_url() }}#mw@module-layouts-1--1">ABOUT</a>
+            <a href="{{ site_url() }}#mw@module-layouts-1--4">FEATURES</a>
+            <a href="{{ site_url() }}#mw@module-layouts-1--7">DIRECTIONS</a>
+            <a href="{{ site_url() }}#mw@module-layouts-1--11">TEACHERS</a>
+            <a href="{{ site_url() }}#mw@module-layouts-1--12">FAQ</a>
         </nav>
         <p>© All Rights Reserved.</p>
         <p>Create a website with Microweber</p>
